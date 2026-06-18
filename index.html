@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Mathéo Menin's engineering portfolio: embedded AI and signal processing engineering student at ENSEEIHT, with projects, international mobility, coursework, activities and contact details."
+    />
+    <title>Mathéo Menin — Engineering Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+
+  <body class="bg-bg font-body text-text antialiased selection:bg-accent/20 selection:text-text">
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-5 focus:top-5 focus:z-50 focus:rounded-pill focus:bg-cta focus:px-5 focus:py-3 focus:text-bg-secondary focus:outline-none focus:ring-4 focus:ring-accent/25">
+      Skip to content
+    </a>
+
+    <header class="fixed inset-x-0 top-0 z-40 border-b border-line/70 bg-bg/92 backdrop-blur-md">
+      <nav class="mx-auto flex h-20 max-w-[1180px] items-center justify-between px-5 sm:px-10 lg:px-20" aria-label="Main navigation">
+        <a href="#home" class="group flex items-center gap-3" aria-label="Mathéo Menin home">
+          <img
+            src="assets/images/logo_n7.png"
+            alt="ENSEEIHT logo"
+            class="h-8 w-auto grayscale opacity-75 transition-all duration-300 group-hover:grayscale-0 group-hover:opacity-100"
+          />
+          <span class="font-ui text-sm font-semibold uppercase tracking-[0.24em] text-text-muted transition-colors duration-300 group-hover:text-text">
+            Mathéo Menin
+          </span>
+        </a>
+
+        <div class="hidden items-center gap-8 lg:flex">
+          <a class="nav-link" href="#home">Home</a>
+          <a class="nav-link" href="#profile">Profile</a>
+          <a class="nav-link" href="#career">Career</a>
+          <a class="nav-link" href="#mobility">Mobility</a>
+          <a class="nav-link" href="#engineering">Courses</a>
+          <a class="nav-link" href="#ppp">PPP</a>
+          <a class="nav-link" href="#activities">Activities</a>
+          <a class="nav-link" href="#contact">Contact</a>
+        </div>
+
+        <a href="#contact" class="hidden rounded-pill bg-cta px-5 py-3 text-sm font-ui font-bold text-bg-secondary transition-all duration-300 hover:-translate-y-0.5 hover:bg-accent-deep focus:outline-none focus:ring-4 focus:ring-accent/25 lg:inline-flex">
+          Get in touch
+        </a>
+
+        <button
+          type="button"
+          class="inline-flex h-11 w-11 items-center justify-center rounded-pill border border-line bg-surface text-text transition-all duration-300 hover:border-accent hover:bg-accent/10 focus:outline-none focus:ring-4 focus:ring-accent/25 lg:hidden"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          data-menu-button
+        >
+          <span class="sr-only">Open menu</span>
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+        </button>
+      </nav>
+
+      <div id="mobile-menu" class="hidden border-t border-line bg-bg px-5 py-5 sm:px-10 lg:hidden" data-mobile-menu>
+        <div class="mx-auto flex max-w-[1180px] flex-col gap-3">
+          <a class="rounded-lg px-4 py-3 font-ui text-base font-semibold text-text transition-colors hover:bg-bg-secondary" href="#home">Home</a>
+          <a class="rounded-lg px-4 py-3 font-ui text-base font-semibold text-text transition-colors hover:bg-bg-secondary" href="#profile">Profile</a>
+          <a class="rounded-lg px-4 py-3 font-ui text-base font-semibold text-text transition-colors hover:bg-bg-secondary" href="#career">Career</a>
+          <a class="rounded-lg px-4 py-3 font-ui text-base font-semibold text-text transition-colors hover:bg-bg-secondary" href="#mobility">Mobility</a>
+          <a class="rounded-lg px-4 py-3 font-ui text-base font-semibold text-text transition-colors hover:bg-bg-secondary" href="#engineering">Courses</a>
+          <a class="rounded-lg px-4 py-3 font-ui text-base font-semibold text-text transition-colors hover:bg-bg-secondary" href="#ppp">PPP</a>
+          <a class="rounded-lg px-4 py-3 font-ui text-base font-semibold text-text transition-colors hover:bg-bg-secondary" href="#activities">Activities</a>
+          <a class="rounded-lg px-4 py-3 font-ui text-base font-semibold text-text transition-colors hover:bg-bg-secondary" href="#contact">Contact</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="home" class="relative isolate overflow-hidden pt-32 sm:pt-36 lg:pt-40">
+        <div class="mx-auto grid max-w-[1180px] items-center gap-16 px-5 pb-24 sm:px-10 lg:grid-cols-[0.86fr_1.14fr] lg:px-20 lg:pb-32">
+          <div class="reveal">
+            <p class="eyebrow">Embedded AI · Signal Processing · ENSEEIHT</p>
+            <h1 class="display-title mt-6 max-w-3xl">
+              I build embedded AI systems from signal to intelligence.
+            </h1>
+            <p class="lead mt-8 max-w-2xl">
+              As an engineering student at ENSEEIHT, I focus on embedded artificial intelligence, signal processing, FPGA electronics and digital implementation through code.
+            </p>
+
+            <div class="mt-10 flex flex-col gap-4 sm:flex-row">
+              <a href="#profile" class="btn-primary inline-flex items-center justify-center">
+                Discover my profile
+              </a>
+              <a href="#career" class="btn-secondary inline-flex items-center justify-center">
+                View my documents
+              </a>
+            </div>
+
+            <dl class="mt-12 grid max-w-2xl grid-cols-1 gap-4 border-t border-line pt-6 sm:grid-cols-3">
+              <div>
+                <dt class="font-ui text-xs font-bold uppercase tracking-[0.22em] text-text-muted">Based in</dt>
+                <dd class="mt-2 font-ui text-sm font-semibold text-text">Toulouse, France</dd>
+              </div>
+              <div>
+                <dt class="font-ui text-xs font-bold uppercase tracking-[0.22em] text-text-muted">Born</dt>
+                <dd class="mt-2 font-ui text-sm font-semibold text-text">01/12/2004</dd>
+              </div>
+              <div>
+                <dt class="font-ui text-xs font-bold uppercase tracking-[0.22em] text-text-muted">I focus on</dt>
+                <dd class="mt-2 font-ui text-sm font-semibold text-text">Embedded AI, signal processing & FPGA</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="relative reveal lg:justify-self-end">
+            <div class="relative aspect-[4/5] overflow-hidden rounded-[180px_180px_34px_34px] bg-surface shadow-soft">
+              <img
+                src="assets/images/photo_profil.jpg"
+                alt="Portrait of Mathéo Menin"
+                class="portrait-image"
+                loading="eager"
+                decoding="async"
+              />
+            </div>
+
+            <aside class="absolute -bottom-8 -left-6 max-w-72 rounded-2xl border border-line/80 bg-surface p-6 shadow-soft sm:-left-10">
+              <p class="font-ui text-xs font-bold uppercase tracking-[0.22em] text-accent">Current direction</p>
+              <p class="mt-3 font-display text-2xl font-semibold leading-tight text-text">
+                Embedded AI systems.
+              </p>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section id="profile" class="scroll-mt-28 border-t border-line bg-surface">
+        <div class="mx-auto grid max-w-[1180px] gap-16 px-5 py-24 sm:px-10 lg:grid-cols-[1fr_0.82fr] lg:px-20 lg:py-32">
+          <div class="reveal">
+            <p class="eyebrow">About me</p>
+            <h2 class="section-title mt-6">
+              From scientific preparation to embedded intelligence.
+            </h2>
+            <p class="lead mt-8">
+              After three years of scientific preparatory classes, I entered ENSEEIHT with a broad engineering foundation, then refined my path toward embedded AI and signal processing.
+            </p>
+          </div>
+
+          <div class="reveal">
+            <div class="editorial-card p-8 sm:p-10">
+              <p class="text-lg leading-8 text-text">
+                I now specialise in embedded AI, with a hands-on interest in signal processing, FPGA electronics and digital implementation through code.
+              </p>
+              <p class="mt-6 text-lg leading-8 text-text-muted">
+                The electrical, electronics and digital track was the starting point of my N7 training. It gave me the foundations I now connect with embedded intelligence, from acquisition and signal analysis to algorithmic deployment.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="career" class="scroll-mt-28 bg-bg">
+        <div class="mx-auto max-w-[1180px] px-5 py-24 sm:px-10 lg:px-20 lg:py-32">
+          <div class="reveal grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
+            <div>
+              <p class="eyebrow">Career development</p>
+              <h2 class="section-title mt-6">
+                Clear documents for a direct conversation.
+              </h2>
+            </div>
+            <p class="lead max-w-2xl">
+              I present my CV and LinkedIn profile as direct entry points: useful for recruiters, clear for a first conversation.
+            </p>
+          </div>
+
+          <div class="reveal mt-14 grid gap-6 lg:grid-cols-[1fr_0.86fr]">
+            <div class="editorial-card p-8 sm:p-10">
+              <p class="font-ui text-xs font-bold uppercase tracking-[0.22em] text-accent">CV</p>
+              <h3 class="mt-4 font-display text-4xl font-semibold leading-tight text-text sm:text-5xl">
+                Curriculum Vitae
+              </h3>
+              <p class="mt-6 max-w-xl text-lg leading-8 text-text-muted">
+                I provide an English and a French version depending on the application context.
+              </p>
+
+              <div class="mt-10 flex flex-col gap-4 sm:flex-row">
+                <a href="assets/docs/CV_Mathéo_Menin_EN.pdf" class="btn-primary inline-flex items-center justify-center">
+                  My CV — English
+                </a>
+                <a href="assets/docs/CV_Mathéo_Menin_FR.pdf" class="btn-secondary inline-flex items-center justify-center">
+                  My CV — French
+                </a>
+              </div>
+            </div>
+
+            <div class="editorial-card flex flex-col justify-between p-8 sm:p-10">
+              <div>
+                <p class="font-ui text-xs font-bold uppercase tracking-[0.22em] text-accent">LinkedIn</p>
+                <h3 class="mt-4 font-display text-4xl font-semibold leading-tight text-text sm:text-5xl">
+                  Connect with me.
+                </h3>
+                <p class="mt-6 text-lg leading-8 text-text-muted">
+                  The QR code is a quick way to reach my LinkedIn profile after exploring my portfolio.
+                </p>
+              </div>
+
+              <div class="mt-10 flex items-center gap-6">
+                <a
+                  href="https://www.linkedin.com/in/menin-matheo/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="qr-frame transition-colors duration-300 hover:border-accent focus:outline-none focus:ring-4 focus:ring-accent/25"
+                  aria-label="Open Mathéo Menin's LinkedIn profile"
+                >
+                  <img src="assets/images/qr_linkedin.png" alt="LinkedIn QR code for Mathéo Menin" loading="lazy" decoding="async" />
+                </a>
+                <p class="font-ui text-sm font-semibold leading-6 text-text-muted">
+                  Click or scan the QR code to reach me on LinkedIn.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="mobility" class="scroll-mt-28 bg-bg-secondary">
+        <div class="mx-auto grid max-w-[1180px] gap-16 px-5 py-24 sm:px-10 lg:grid-cols-[1.1fr_0.9fr] lg:px-20 lg:py-32">
+          <div class="reveal">
+            <p class="eyebrow">International mobilities</p>
+            <h2 class="section-title mt-6">
+              An internship experience at the University of Quito.
+            </h2>
+            <p class="lead mt-8">
+              I went to the University of Quito, in Ecuador, to complete an internship at the intersection of artificial intelligence, biology and signal processing.
+            </p>
+          </div>
+
+          <div class="reveal">
+            <div class="editorial-card p-8 sm:p-10">
+              <p class="font-ui text-xs font-bold uppercase tracking-[0.22em] text-accent">University of Quito · Ecuador</p>
+              <h3 class="mt-5 font-display text-3xl font-semibold leading-tight text-text sm:text-4xl">
+                PoC for acoustic mosquito recognition with AI
+              </h3>
+              <p class="mt-6 text-lg leading-8 text-text">
+                The internship focused on a Proof of Concept (PoC) for an artificial intelligence system able to identify whether a mosquito carries dengue, chikungunya or malaria, based only on the sound produced by the beating of its wings.
+              </p>
+              <p class="mt-6 text-lg leading-8 text-text-muted">
+                The goal was to transform a very fine acoustic signal into actionable information to support diagnosis.
+              </p>
+
+              <p class="mt-10 font-ui text-xs font-bold uppercase tracking-[0.22em] text-text-muted">Detailed project:</p>
+              <button
+                type="button"
+                class="btn-secondary mt-4 inline-flex items-center justify-center cursor-default hover:translate-y-0 focus:outline-none focus:ring-4 focus:ring-accent/25"
+                aria-label="Detailed project will be available soon"
+                data-coming-soon
+              >
+                Coming soon...
+              </button>
+              <p class="sr-only" data-coming-soon-status aria-live="polite"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="engineering" class="scroll-mt-28 bg-bg">
+        <div class="mx-auto max-w-[1180px] px-5 py-24 sm:px-10 lg:px-20 lg:py-32">
+          <div class="reveal grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
+            <div>
+              <p class="eyebrow">Engineering School 2024–2027</p>
+              <h2 class="section-title mt-6">
+                Engineering courses at N7.
+              </h2>
+            </div>
+            <p class="lead max-w-2xl">
+              At ENSEEIHT, I first built a broad foundation in the electrical, electronics and digital track before moving toward embedded AI, signal processing and digital systems.
+            </p>
+          </div>
+
+          <div class="reveal mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+            <article class="editorial-card p-8">
+              <p class="font-ui text-xs font-bold uppercase tracking-[0.22em] text-accent">Semester 5</p>
+              <h3 class="mt-4 font-display text-2xl font-semibold leading-tight text-text">Scientific foundations and systems</h3>
+              <ul class="mt-6 space-y-3 text-base leading-7 text-text-muted">
+                <li>Soft and Human Skills (English, Japanese, Sport, Careers and Management)</li>
+                <li>Integration and Probabilities</li>
+                <li>Logic Circuit Design</li>
+                <li>Fundamentals of Circuits</li>
+                <li>Physics of Electricity</li>
+                <li>Informatics and Architecture</li>
+              </ul>
+            </article>
+
+            <article class="editorial-card p-8">
+              <p class="font-ui text-xs font-bold uppercase tracking-[0.22em] text-accent">Semester 6</p>
+              <h3 class="mt-4 font-display text-2xl font-semibold leading-tight text-text">Analysis, control and connected objects</h3>
+              <ul class="mt-6 space-y-3 text-base leading-7 text-text-muted">
+                <li>Soft and Human Skills</li>
+                <li>Numerical Analysis and Statistics</li>
+                <li>Signals and Control Systems</li>
+                <li>Electrical Circuits and Systems</li>
+                <li>Components and Architectures</li>
+                <li>Internet of Things (IoT)</li>
+              </ul>
+            </article>
+
+            <article class="editorial-card p-8">
+              <p class="font-ui text-xs font-bold uppercase tracking-[0.22em] text-accent">Semester 7</p>
+              <h3 class="mt-4 font-display text-2xl font-semibold leading-tight text-text">Analog, digital and propagation</h3>
+              <ul class="mt-6 space-y-3 text-base leading-7 text-text-muted">
+                <li>Soft and Human Skills</li>
+                <li>Analog and RF (Radio Frequency)</li>
+                <li>Low-Frequency Analog</li>
+                <li>Digital</li>
+                <li>Electromagnetic Propagation</li>
+                <li>Information Processing</li>
+              </ul>
+            </article>
+
+            <article class="editorial-card p-8">
+              <p class="font-ui text-xs font-bold uppercase tracking-[0.22em] text-accent">Semester 8</p>
+              <h3 class="mt-4 font-display text-2xl font-semibold leading-tight text-text">Advanced systems and signal intelligence</h3>
+              <ul class="mt-6 space-y-3 text-base leading-7 text-text-muted">
+                <li>Soft and Human Skills</li>
+                <li>Applied Mathematics</li>
+                <li>Digital Systems Architecture</li>
+                <li>Image Processing and Modeling</li>
+                <li>Signal - Advanced Methods for Embedded Signal Processing</li>
+                <li>Introduction to AI</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="ppp" class="scroll-mt-28 bg-surface">
+        <div class="mx-auto grid max-w-[1180px] gap-16 px-5 py-24 sm:px-10 lg:grid-cols-[0.9fr_1.1fr] lg:px-20 lg:py-32">
+          <div class="reveal">
+            <p class="eyebrow">Personal Professional Project</p>
+            <h2 class="section-title mt-6">
+              My Personal Professional Project.
+            </h2>
+            <p class="lead mt-8">
+              I present my PPP as a structuring step in my path: context, intentions and professional direction.
+            </p>
+          </div>
+
+          <div class="reveal">
+            <article class="editorial-card p-8 sm:p-10">
+              <p class="font-ui text-xs font-bold uppercase tracking-[0.22em] text-accent">PPP presentation</p>
+              <h3 class="mt-4 font-display text-4xl font-semibold leading-tight text-text">
+                Personal Professional Project
+              </h3>
+              <p class="mt-6 text-lg leading-8 text-text-muted">
+                The PDF gathers the essential elements of the project, its context and the way I want to shape my professional development.
+              </p>
+              <a href="assets/docs/Personal_Professional_Project.pdf" class="btn-primary mt-8 inline-flex items-center justify-center">
+                Open PPP presentation
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="interviews" class="scroll-mt-28 bg-bg">
+        <div class="mx-auto max-w-[1180px] px-5 py-24 sm:px-10 lg:px-20 lg:py-32">
+          <div class="reveal editorial-card p-8 sm:p-12">
+            <p class="eyebrow">Interviews</p>
+            <h2 class="section-title mt-6">
+              Learning from people who built their own path.
+            </h2>
+            <p class="lead mt-8 max-w-3xl">
+              Interested in freelance work, I interviewed Charly MEZARI, a freelance PHP/Symfony back-end web developer, to understand whether that way of working could fit my future career.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="sustainability" class="scroll-mt-28 bg-bg-secondary">
+        <div class="mx-auto max-w-[1180px] px-5 py-24 text-center sm:px-10 lg:px-20 lg:py-32">
+          <div class="reveal">
+            <p class="eyebrow">Sustainability & Civic Engagement</p>
+            <h2 class="section-title mt-6">
+              Coming soon.
+            </h2>
+            <p class="lead mx-auto mt-8 max-w-2xl">
+              I plan to enrich this section with concrete initiatives linked to the environment, local impact or collective commitment.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="activities" class="scroll-mt-28 bg-bg">
+        <div class="mx-auto max-w-[1180px] px-5 py-24 sm:px-10 lg:px-20 lg:py-32">
+          <div class="reveal grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
+            <div>
+              <p class="eyebrow">Sport & other activities</p>
+              <h2 class="section-title mt-6">
+                Energy built through sport and community.
+              </h2>
+            </div>
+            <p class="lead max-w-2xl">
+              Beyond engineering, these activities shape my balance, discipline, presence and taste for sharing.
+            </p>
+          </div>
+
+          <div class="reveal mt-14 grid gap-6 md:grid-cols-2">
+            <article class="activity-card">
+              <div class="min-h-56 rounded-2xl bg-bg-secondary p-8">
+                <p class="font-ui text-xs font-bold uppercase tracking-[0.22em] text-accent">Sport</p>
+                <h3 class="mt-5 font-display text-4xl font-semibold leading-tight text-text">Football</h3>
+              </div>
+              <div class="p-8">
+                <p class="leading-7 text-text-muted">
+                  I played goalkeeper at a high level during my teenage years. I now continue with my school's university team.
+                </p>
+              </div>
+            </article>
+
+            <article class="activity-card">
+              <div class="min-h-56 rounded-2xl bg-bg-secondary p-8">
+                <p class="font-ui text-xs font-bold uppercase tracking-[0.22em] text-accent">Sport</p>
+                <h3 class="mt-5 font-display text-4xl font-semibold leading-tight text-text">Volleyball</h3>
+              </div>
+              <div class="p-8">
+                <p class="leading-7 text-text-muted">
+                  I play volleyball with the ENSEEIHT university team whenever my schedule allows it.
+                </p>
+              </div>
+            </article>
+
+            <article class="activity-card">
+              <div class="min-h-56 rounded-2xl bg-bg-secondary p-8">
+                <p class="font-ui text-xs font-bold uppercase tracking-[0.22em] text-accent">Personal</p>
+                <h3 class="mt-5 font-display text-4xl font-semibold leading-tight text-text">Cooking & Pastry</h3>
+              </div>
+              <div class="p-8">
+                <p class="leading-7 text-text-muted">
+                  This passion was passed on to me by my father. Since childhood, I have loved hosting and preparing dishes or desserts to create a pleasant moment.
+                </p>
+              </div>
+            </article>
+
+            <article class="activity-card">
+              <div class="min-h-56 rounded-2xl bg-bg-secondary p-8">
+                <p class="font-ui text-xs font-bold uppercase tracking-[0.22em] text-accent">Student life</p>
+                <h3 class="mt-5 font-display text-4xl font-semibold leading-tight text-text">Event Organization</h3>
+              </div>
+              <div class="p-8">
+                <p class="leading-7 text-text-muted">
+                  I enjoy organizing events at ENSEEIHT. I have also served as one of the managers of the student common room, a place that regularly hosts key moments of student life.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="border-t border-line bg-cta text-bg-secondary">
+      <div class="mx-auto max-w-[1180px] px-5 py-16 sm:px-10 lg:px-20">
+        <div class="grid gap-12 lg:grid-cols-[1fr_0.72fr_0.72fr] lg:items-start">
+          <div class="reveal">
+            <p class="font-ui text-xs font-bold uppercase tracking-[0.22em] text-bg-secondary/70">Contact</p>
+            <h2 class="mt-5 font-display text-4xl font-semibold leading-tight sm:text-5xl">
+              Let’s continue the conversation.
+            </h2>
+            <div class="mt-8 flex flex-col gap-3 font-ui text-base leading-7 text-bg-secondary/80">
+              <a class="transition-colors duration-300 hover:text-white" href="mailto:meninmatheo@gmail.com">meninmatheo@gmail.com</a>
+              <a class="transition-colors duration-300 hover:text-white" href="tel:+33618825353">06 18 82 53 53</a>
+              <span>31000 Toulouse, France</span>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <p class="font-ui text-xs font-bold uppercase tracking-[0.22em] text-bg-secondary/70">LinkedIn</p>
+            <a
+              href="https://www.linkedin.com/in/menin-matheo/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-5 inline-block rounded-2xl bg-bg p-3 transition-colors duration-300 hover:bg-bg-secondary focus:outline-none focus:ring-4 focus:ring-accent/25"
+              aria-label="Open Mathéo Menin's LinkedIn profile"
+            >
+              <img src="assets/images/qr_linkedin.png" alt="LinkedIn QR code for Mathéo Menin" class="h-40 w-40 object-contain" loading="lazy" decoding="async" />
+            </a>
+            <p class="mt-4 font-ui text-sm leading-6 text-bg-secondary/70">
+              Click or scan to connect with me.
+            </p>
+          </div>
+
+          <div class="reveal lg:text-right">
+            <img
+              src="assets/images/logo_n7.png"
+              alt="ENSEEIHT logo"
+              class="mx-auto h-10 w-auto grayscale opacity-75 transition-all duration-300 hover:grayscale-0 hover:opacity-100 lg:ml-auto"
+              loading="lazy"
+              decoding="async"
+            />
+            <p class="mt-8 font-display text-2xl font-semibold leading-tight">Personal portfolio</p>
+            <p class="mt-4 font-ui text-sm leading-6 text-bg-secondary/60">
+              Embedded AI & Signal Processing Engineering Student at ENSEEIHT.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-14 border-t border-bg-secondary/15 pt-6 text-sm leading-6 text-bg-secondary/50">
+          © <span id="year"></span> Mathéo Menin. Personal portfolio.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
